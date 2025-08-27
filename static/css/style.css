@@ -1,0 +1,212 @@
+
+body {
+    font-family: 'Montserrat', 'Roboto', 'Segoe UI', 'Arial', sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+
+.fancy-bg {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 0;
+    background: linear-gradient(120deg, #6fa3ef 0%, #1e3c72 100%);
+    opacity: 0.55;
+    animation: bgmove 10s linear infinite alternate;
+}
+@keyframes bgmove {
+    0% { filter: blur(0px) brightness(1); }
+    100% { filter: blur(2px) brightness(1.08); }
+}
+
+
+.container {
+    max-width: 420px;
+    margin: 60px auto;
+    background: rgba(255,255,255,0.97);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(30,60,114,0.18);
+    padding: 40px 28px 32px 28px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+
+.fancy-shadow {
+    box-shadow: 0 8px 32px rgba(30,60,114,0.18), 0 1.5px 8px rgba(111,163,239,0.10);
+}
+
+
+
+body {
+    font-family: 'Montserrat', 'Roboto', 'Segoe UI', 'Arial', sans-serif;
+    background: #6a7fd7;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.fancy-bg {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 0;
+    background: radial-gradient(circle at 60% 40%, #8ea7e9 0%, #6a7fd7 100%);
+    opacity: 0.9;
+}
+
+.pomodoro-card {
+    max-width: 370px;
+    margin: 40px auto;
+    background: #f7f7fb;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(106,127,215,0.18);
+    padding: 32px 18px 24px 18px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 18px;
+}
+.window-controls {
+    display: flex;
+    gap: 6px;
+    margin-right: 12px;
+}
+.window-btn {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d1d5e9;
+    display: inline-block;
+}
+.pomodoro-title {
+    font-family: 'Montserrat', 'Segoe UI', sans-serif;
+    font-size: 1.25em;
+    color: #222;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.timer-section {
+    margin-bottom: 18px;
+}
+.circle-timer {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 8px auto;
+}
+.circle-timer svg {
+    position: absolute;
+    top: 0; left: 0;
+}
+.timer-center {
+    position: absolute;
+    top: 0; left: 0;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.circle-timer-text {
+    font-family: 'Montserrat', 'Roboto Mono', monospace;
+    font-size: 2.6em;
+    color: #222;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.circle-status {
+    font-size: 1.1em;
+    color: #555;
+    margin-top: 8px;
+    margin-bottom: 2px;
+}
+
+.circle-controls {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+.circle-btn {
+    font-family: 'Montserrat', 'Roboto', sans-serif;
+    font-size: 1.1em;
+    padding: 10px 32px;
+    border-radius: 24px;
+    border: 2px solid #6a7fd7;
+    background: #fff;
+    color: #6a7fd7;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(106,127,215,0.08);
+    transition: background 0.2s, color 0.2s, border 0.2s;
+    outline: none;
+}
+.circle-btn.primary {
+    background: linear-gradient(90deg, #6a7fd7 60%, #8ea7e9 100%);
+    color: #fff;
+    border: none;
+}
+.circle-btn.secondary {
+    background: #fff;
+    color: #6a7fd7;
+    border: 2px solid #6a7fd7;
+}
+.circle-btn:hover {
+    background: #e3e6f3;
+    color: #222;
+    border-color: #8ea7e9;
+}
+.circle-btn.primary:hover {
+    background: linear-gradient(90deg, #8ea7e9 60%, #6a7fd7 100%);
+    color: #fff;
+}
+
+.progress-section {
+    margin-top: 18px;
+}
+.progress-card {
+    background: #eef1fa;
+    border-radius: 16px;
+    padding: 18px 12px 12px 12px;
+    box-shadow: 0 2px 8px rgba(106,127,215,0.06);
+}
+.progress-title {
+    font-size: 1em;
+    color: #222;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: left;
+}
+.progress-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    gap: 18px;
+}
+.progress-item {
+    text-align: center;
+}
+.progress-value {
+    font-size: 1.5em;
+    color: #6a7fd7;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+.progress-label {
+    font-size: 0.95em;
+    color: #888;
+}
